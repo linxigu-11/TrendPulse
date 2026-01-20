@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment files (keep example)
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Flutter (root-level safety; subproject has its own ignores)
+trendpulse_app/build/
+trendpulse_app/.dart_tool/
+trendpulse_app/.flutter-plugins
+trendpulse_app/.flutter-plugins-dependencies
+trendpulse_app/.metadata
+trendpulse_app/.packages
+
